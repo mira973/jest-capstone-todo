@@ -1,0 +1,13 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`summarizeTasks 1`] = `
+{
+  "active": 1,
+  "done": 1,
+  "titles": [
+    "Learn SQL",
+    "Learn Jest",
+  ],
+  "total": 2,
+}
+`;
