@@ -35,8 +35,9 @@ npm run test:coverage # тесты + отчёт о покрытии
 - Порог покрытия (`coverageThreshold`)
 
 ## Покрытие
+<img width="702" height="217" alt="image" src="https://github.com/user-attachments/assets/54c23978-d60c-49c2-b4f8-b010b453af37" />
 
-<!-- Вставьте сюда скриншот таблицы покрытия из `npm run test:coverage` -->
+
 
 ---
 
